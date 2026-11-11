@@ -36,7 +36,7 @@ Self-host the whole stack, or start free on **Pug Cloud**. The same code runs bo
 - **Profiles**: one timeline per person, with their anonymous history merged in at sign-in.
 - **Insights**: trends, funnels, retention, segmentation, user flows and top K, filtered and broken down by any property.
 - **Dashboards**: pin insights and notes as tiles on a grid that shares one time window.
-- **MCP server**: ask your analytics from your editor. Twelve read-only tools give an AI agent the same numbers your dashboard shows.
+- **MCP server**: ask your analytics from your editor. An AI agent reads the same numbers your dashboard shows, and can create and edit dashboards for you.
 - **SSO**: Google Workspace, or your own identity provider over OIDC.
 
 ## Repositories
