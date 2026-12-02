@@ -126,7 +126,17 @@ Ruby SDK. Server-side events plus profile and insight reads, for Rails or plain 
 [![gem](https://img.shields.io/gem/v/pug-sh?color=3C68D9&labelColor=172646&logo=rubygems)](https://rubygems.org/gems/pug-sh)
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+### [sdk-react-native](https://github.com/pug-sh/sdk-react-native)
+
+React Native SDK. App opens, installs and screen views on the native Android and iOS SDKs, with typed events and React Navigation and Expo Router tracking.
+
+`@pug-sh/react-native` `MIT`
+
+[![npm](https://img.shields.io/npm/v/@pug-sh/react-native?color=3C68D9&labelColor=172646&logo=npm)](https://www.npmjs.com/package/@pug-sh/react-native)
+
+</td>
 </tr>
 </table>
 
@@ -153,7 +163,7 @@ track('order_completed', { amount: 49.0, currency: 'USD' })
 ## Where this goes
 
 - **A rock-solid analytics core first.** Events, profiles, insights and dashboards you can trust.
-- **More SDKs.** Native iOS and React Native, plus server SDKs for Go, Rust, Java and Python.
+- **More SDKs.** Native iOS, plus server SDKs for Go, Rust, Java and Python.
 - **DPDP hardening.** Consent records, data-principal rights and breach notification for India's privacy law, on top of the erasure that ships today.
 - **Customer engagement.** Campaigns built from the profiles and events you already track, sent by push, email, SMS, WhatsApp or webhook.
 
